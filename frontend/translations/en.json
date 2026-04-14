@@ -1,0 +1,22 @@
+{
+  "app_title": "Smart Krishi Sahayak",
+  "home": "Home",
+  "dashboard": "Dashboard",
+  "upload_prompt": "Upload Crop Image",
+  "upload_btn": "Identify Disease",
+  "select_language": "Select Language",
+  "weather_title": "Local Weather",
+  "schemes_title": "Govt Schemes",
+  "schemes_desc": "PM-Kisan Samman Nidhi: Financial benefit of Rs 6000/- per year.",
+  "chat_title": "Krishi Chatbot",
+  "chat_placeholder": "Ask a question...",
+  "chat_send": "Send",
+  "results_title": "Analysis Results",
+  "disease_name": "Disease Name",
+  "causes": "Causes",
+  "fertilizers": "Recommended Action",
+  "prevention": "Prevention",
+  "no_file_error": "Please select an image first.",
+  "history_title": "Your Past Uploads",
+  "no_history": "No past uploads found."
+}

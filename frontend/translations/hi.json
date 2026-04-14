@@ -1,0 +1,22 @@
+{
+  "app_title": "स्मार्ट कृषि सहायक",
+  "home": "होम",
+  "dashboard": "डैशबोर्ड",
+  "upload_prompt": "फसल की छवि अपलोड करें",
+  "upload_btn": "रोग पहचानें",
+  "select_language": "भाषा चुनें",
+  "weather_title": "स्थानीय मौसम",
+  "schemes_title": "सरकारी योजनाएं",
+  "schemes_desc": "पीएम-किसान सम्मान निधि: प्रति वर्ष 6000/- रुपये का वित्तीय लाभ।",
+  "chat_title": "कृषि चैटबॉट",
+  "chat_placeholder": "कोई प्रश्न पूछें...",
+  "chat_send": "भेजें",
+  "results_title": "विश्लेषण परिणाम",
+  "disease_name": "रोग का नाम",
+  "causes": "कारण",
+  "fertilizers": "अनुशंसित कार्रवाई",
+  "prevention": "रोकथाम",
+  "no_file_error": "कृपया पहले एक छवि चुनें।",
+  "history_title": "आपके पिछले अपलोड",
+  "no_history": "कोई पिछला अपलोड नहीं मिला।"
+}
