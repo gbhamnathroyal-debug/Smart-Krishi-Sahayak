@@ -1,0 +1,22 @@
+{
+  "app_title": "ସ୍ମାର୍ଟ କୃଷି ସହାୟକ",
+  "home": "ହୋମ୍",
+  "dashboard": "ଡ୍ୟାସବୋର୍ଡ",
+  "upload_prompt": "ଫସଲ ଚିତ୍ର ଅପଲୋଡ୍ କରନ୍ତୁ",
+  "upload_btn": "ରୋଗ ଚିହ୍ନଟ କରନ୍ତୁ",
+  "select_language": "ଭାଷା ବାଛନ୍ତୁ",
+  "weather_title": "ସ୍ଥାନୀୟ ପାଣିପାଗ",
+  "schemes_title": "ସରକାରୀ ଯୋଜନା",
+  "schemes_desc": "ପିଏମ୍-କିସାନ୍ ସମ୍ମାନ ନିଧି: ବର୍ଷକୁ ୬୦୦୦ ଟଙ୍କା ଆର୍ଥିକ ଲାଭ।",
+  "chat_title": "କୃଷି ଚାଟବୋଟ୍",
+  "chat_placeholder": "ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ...",
+  "chat_send": "ପଠାନ୍ତୁ",
+  "results_title": "ଫଳାଫଳ",
+  "disease_name": "ରୋଗର ନାମ",
+  "causes": "କାରଣ",
+  "fertilizers": "ପରାମର୍ଶ",
+  "prevention": "ପ୍ରତିକାର",
+  "no_file_error": "ଦୟାକରି ଚିତ୍ର ବାଛନ୍ତୁ।",
+  "history_title": "ପୂର୍ବ ଅପଲୋଡ୍",
+  "no_history": "କୌଣସି ଅପଲୋଡ୍ ମିଳିଲାନି।"
+}

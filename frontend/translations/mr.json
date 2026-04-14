@@ -1,0 +1,22 @@
+{
+  "app_title": "स्मार्ट कृषी सहाय्यक",
+  "home": "मुख्यपृष्ठ",
+  "dashboard": "डॅशबोर्ड",
+  "upload_prompt": "पिकाचा फोटो अपलोड करा",
+  "upload_btn": "रोग ओळखा",
+  "select_language": "भाषा निवडा",
+  "weather_title": "स्थानिक हवामान",
+  "schemes_title": "सरकारी योजना",
+  "schemes_desc": "पीएम-किसान सन्मान निधी: प्रति वर्ष 6000 रुपये आर्थिक लाभ.",
+  "chat_title": "कृषी चॅटबॉट",
+  "chat_placeholder": "काही प्रश्न विचारा...",
+  "chat_send": "पाठवा",
+  "results_title": "विश्लेषण परिणाम",
+  "disease_name": "रोगाचे नाव",
+  "causes": "कारणे",
+  "fertilizers": "शिफारस केलेली कारवाई",
+  "prevention": "प्रतिबंध",
+  "no_file_error": "कृपया आधी फोटो निवडा.",
+  "history_title": "तुमचे मागील अपलोड",
+  "no_history": "मागील अपलोड आढळले नाहीत."
+}

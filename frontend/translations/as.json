@@ -1,0 +1,22 @@
+{
+  "app_title": "স্মাৰ্ট কৃষি সহায়ক",
+  "home": "হোম",
+  "dashboard": "ডেচবৰ্ড",
+  "upload_prompt": "শস্যৰ ফটো আপল'ড কৰক",
+  "upload_btn": "ৰোগ চিনাক্ত কৰক",
+  "select_language": "ভাষা নিৰ্বাচন কৰক",
+  "weather_title": "স্থানীয় বতৰ",
+  "schemes_title": "চৰকাৰী আঁচনি",
+  "schemes_desc": "পিএম-কিষাণ সন্মান নিধি: বছৰি ৬০০০ টকা।",
+  "chat_title": "কৃষি চেটবট",
+  "chat_placeholder": "প্ৰশ্ন সোধক...",
+  "chat_send": "পঠিয়াওক",
+  "results_title": "বিশ্লেষণৰ ফলাফল",
+  "disease_name": "ৰোগৰ নাম",
+  "causes": "কাৰণ",
+  "fertilizers": "প্ৰস্তাবিত ব্যৱস্থা",
+  "prevention": "প্ৰতিৰোধ",
+  "no_file_error": "অনুগ্ৰহ কৰি ফটো বাছক।",
+  "history_title": "পূৰ্বৰ আপল'ডসমূহ",
+  "no_history": "কোনো আপল'ড পোৱা নগ'ল।"
+}

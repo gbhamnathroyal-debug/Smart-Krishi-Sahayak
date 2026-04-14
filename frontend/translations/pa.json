@@ -1,0 +1,22 @@
+{
+  "app_title": "ਸਮਾਰਟ ਕ੍ਰਿਸ਼ੀ ਸਹਾਇਕ",
+  "home": "ਗ੍ਰਹਿ",
+  "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+  "upload_prompt": "ਫ਼ਸਲ ਦੀ ਤਸਵੀਰ ਅਪਲੋਡ ਕਰੋ",
+  "upload_btn": "ਬਿਮਾਰੀ ਦੀ ਪਛਾਣ ਕਰੋ",
+  "select_language": "ਭਾਸ਼ਾ ਚੁਣੋ",
+  "weather_title": "ਸਥਾਨਕ ਮੌਸਮ",
+  "schemes_title": "ਸਰਕਾਰੀ ਸਕੀਮਾਂ",
+  "schemes_desc": "ਪੀਐਮ-ਕਿਸਾਨ ਸੰਮਾਨ ਨਿਧੀ: ਪ੍ਰਤੀ ਸਾਲ 6000 ਰੁਪਏ ਦਾ ਲਾਭ।",
+  "chat_title": "ਕ੍ਰਿਸ਼ੀ ਚੈਟਬੋਟ",
+  "chat_placeholder": "ਕੋਈ ਸਵਾਲ ਪੁੱਛੋ...",
+  "chat_send": "ਭੇਜੋ",
+  "results_title": "ਵਿਸ਼ਲੇਸ਼ਣ ਦੇ ਨਤੀਜੇ",
+  "disease_name": "ਬਿਮਾਰੀ ਦਾ ਨਾਂ",
+  "causes": "ਕਾਰਨ",
+  "fertilizers": "ਸਿਫਾਰਸ਼ ਕੀਤੀ ਕਾਰਵਾਈ",
+  "prevention": "ਰੋਕਥਾਮ",
+  "no_file_error": "ਕਿਰਪਾ ਕਰਕੇ ਪਹਿਲਾਂ ਤਸਵੀਰ ਚੁਣੋ।",
+  "history_title": "ਪਿਛਲੇ ਅਪਲੋਡਸ",
+  "no_history": "ਕੋਈ ਪਿਛਲਾ ਅਪਲੋਡ ਨਹੀਂ ਮਿਲਿਆ।"
+}

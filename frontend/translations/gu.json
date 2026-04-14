@@ -1,0 +1,22 @@
+{
+  "app_title": "સ્માર્ટ કૃષિ સહાયક",
+  "home": "હોમ",
+  "dashboard": "ડેશબોર્ડ",
+  "upload_prompt": "પાકનો ફોટો અપલોડ કરો",
+  "upload_btn": "રોગ ઓળખો",
+  "select_language": "ભાષા પસંદ કરો",
+  "weather_title": "સ્થાનિક હવામાન",
+  "schemes_title": "સરકારી યોજનાઓ",
+  "schemes_desc": "પીએમ-કિસાન સન્માન નિધિ: પ્રતિ વર્ષ 6000 રૂપિયાનો લાભ.",
+  "chat_title": "કૃષિ ચેટબોટ",
+  "chat_placeholder": "કોઈ પ્રશ્ન પૂછો...",
+  "chat_send": "મોકલો",
+  "results_title": "પરિણામો",
+  "disease_name": "રોગનું નામ",
+  "causes": "કારણો",
+  "fertilizers": "ભલામણ કરેલ પગલાં",
+  "prevention": "નિવારણ",
+  "no_file_error": "પહેલા ફોટો પસંદ કરો.",
+  "history_title": "અગાઉના અપલોડ્સ",
+  "no_history": "કોઈ અપલોડ્સ મળ્યા નથી."
+}

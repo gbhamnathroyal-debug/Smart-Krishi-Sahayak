@@ -1,0 +1,22 @@
+{
+  "app_title": "سمارٹ کرشی سہایک",
+  "home": "ہوم",
+  "dashboard": "ڈیش بورڈ",
+  "upload_prompt": "فصل کی تصویر اپ لوڈ کریں",
+  "upload_btn": "بیماری کی شناخت کریں",
+  "select_language": "زبان منتخب کریں",
+  "weather_title": "مقامی موسم",
+  "schemes_title": "سرکاری اسکیمیں",
+  "schemes_desc": "پی ایم کسان سمان ندھی: سالانہ 6000 روپے کا فائدہ۔",
+  "chat_title": "کرشی چیٹ بوٹ",
+  "chat_placeholder": "ایک سوال پوچھیں...",
+  "chat_send": "بھیجیں",
+  "results_title": "تجزیہ کے نتائج",
+  "disease_name": "بیماری کا نام",
+  "causes": "اسباب",
+  "fertilizers": "تجویز کردہ اقدام",
+  "prevention": "روک تھام",
+  "no_file_error": "براہ کرم پہلے ایک تصویر منتخب کریں۔",
+  "history_title": "آپ کے پچھلے اپ لوڈز",
+  "no_history": "کوئی پچھلا اپ لوڈ نہیں ملا۔"
+}
